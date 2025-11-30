@@ -1,0 +1,369 @@
+/* Headeris */
+.header-pilnas {
+  max-width: 1920px;
+  width: 100%;
+  height: 69px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+.header-trys-mygtukai {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.keliauk-kartu button,
+.header-trys-mygtukai button {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1b6bed;
+  margin: 20px;
+  background-color: white;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Main apie mus */
+.atrask-lietuva-is-naujo {
+  display: flex;
+  align-items: center;
+  max-width: 1920px;
+  width: 100%;
+  min-height: 290px;
+  background-image: url(background-mes-dirbame.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.uzrasas {
+  padding-left: 100px;
+}
+.uzrasas h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: white;
+  margin: 0 auto;
+  max-width: 100%;
+  padding-left: 0;
+}
+
+/* uzrasas */
+.pilna-uzraso-deze {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1920px;
+  width: 100%;
+  min-height: 832px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.abieju-dezute {
+  max-width: 756px;
+  width: 100%;
+  min-height: 587px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.citatos-kabutes {
+  width: 64px;
+  padding-top: 25px;
+}
+
+.lankytinos-uzrasas p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 200%;
+  color: #666666;
+}
+
+.laikrascio-nuotrauka {
+  max-width: 534px;
+  width: 100%;
+  min-height: 587px;
+  background-image: url("laikrastis.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* Footeris */
+.footeris-visas {
+  background-color: #11224d;
+  max-width: 1920px;
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.keliauk-kartu-dezute {
+  padding: 100px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.keliauk-kartu-foto {
+  width: 244.13px;
+  height: 30px;
+  padding-bottom: 10px;
+}
+
+.navigacijos {
+  flex: 2;
+  padding: 30px 20px 0 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.sekite-mus p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  width: auto;
+  height: 23px;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.navigacijos-eilute h1,
+.navigacijos-eilute button {
+  display: flex;
+  flex-direction: column;
+  padding-right: 40px;
+  text-align: left;
+  margin: 0 0 20px 0;
+}
+
+.navigacijos-eilute h1 {
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+}
+
+.navigacijos-eilute button {
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  background: none;
+  border: none;
+  outline: none;
+  padding-bottom: 20px;
+  cursor: pointer;
+}
+
+.kontaktu-lentele h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: white;
+}
+
+.kontaktu-lentele p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  line-height: 150%;
+  margin: 0 0 10px 0;
+}
+
+/* footeris-2 */
+.copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #11224d;
+  max-width: 1920px;
+  width: 100%;
+  min-height: 100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Planšetė */
+@media (max-width: 1024px) {
+  .header-pilnas {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .header-trys-mygtukai {
+    justify-content: center;
+    flex-basis: 100%;
+  }
+
+  .keliauk-kartu button,
+  .header-trys-mygtukai button {
+    margin: 10px 8px;
+    font-size: 14px;
+  }
+
+  .atrask-lietuva-is-naujo {
+    min-height: 180px;
+    padding: 0 15px;
+  }
+
+  .uzrasas h1 {
+    font-size: 28px;
+    padding-left: 0;
+    max-width: 100%;
+  }
+
+  .pilna-uzraso-deze {
+    flex-direction: column;
+    min-height: auto;
+    padding: 10px;
+  }
+
+  .abieju-dezute,
+  .laikrascio-nuotrauka {
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .footeris-visas {
+    flex-direction: column;
+    min-height: auto;
+    padding: 30px 15px;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .keliauk-kartu-dezute,
+  .navigacijos {
+    padding: 0;
+    width: 100%;
+    flex: none;
+  }
+
+  .navigacijos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navigacijos-eilute h1,
+  .navigacijos-eilute button {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .sekite-mus p {
+    width: auto;
+    margin-bottom: 15px;
+  }
+
+  .copyright {
+    min-height: 80px;
+    padding: 10px 15px;
+  }
+}
+
+/* Telefonui */
+@media (max-width: 600px) {
+  .header-pilnas {
+    height: auto;
+    padding: 10px 15px;
+  }
+
+  .header-trys-mygtukai {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .keliauk-kartu button,
+  .header-trys-mygtukai button {
+    margin: 8px 0;
+    font-size: 14px;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .atrask-lietuva-is-naujo {
+    min-height: 150px;
+    padding: 0 10px;
+  }
+
+  .uzrasas h1 {
+    font-size: 24px;
+  }
+
+  .pilna-uzraso-deze {
+    padding: 10px;
+    min-height: auto;
+  }
+
+  .abieju-dezute,
+  .laikrascio-nuotrauka {
+    max-width: 100%;
+    min-height: auto;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  .footeris-visas {
+    flex-direction: column;
+    min-height: auto;
+    padding: 20px 10px;
+    gap: 15px;
+  }
+
+  .keliauk-kartu-dezute,
+  .navigacijos {
+    padding: 0;
+    width: 100%;
+    flex: none;
+  }
+
+  .navigacijos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navigacijos-eilute h1,
+  .navigacijos-eilute button {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .sekite-mus p {
+    margin-bottom: 10px;
+  }
+
+  .copyright {
+    min-height: 70px;
+    padding: 8px 10px;
+  }
+}
